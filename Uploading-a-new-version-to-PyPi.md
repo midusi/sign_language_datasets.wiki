@@ -1,4 +1,4 @@
-* Create a venv with `twine` and `wheel` installed
+* Create a venv with packages `twine` and `wheel` installed
 * Prepare the new version and upload it to Testing PyPi:
     * Choose a new version for the package.  Use [semantic versioning](https://semver.org/) as a guideline for the versioning scheme. Call this $VERSION.
     * Change the `version` field in `setup.py` to $VERSION. 
